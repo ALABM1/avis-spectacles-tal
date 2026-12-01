@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="899" height="329" rx="14" fill="#ffffff" stroke="#e4e7ec"/>
+<text x="28" y="40" font-size="19" font-weight="700" fill="#1d2939">Notes données par llama3.2:3b (300 avis)</text>
+<text x="28" y="63" font-size="13" fill="#667085">Chaque avis est noté de 1 à 5 étoiles, puis converti en polarité.</text>
+<rect x="60" y="267" width="64" height="3" rx="6" fill="#f04438"/>
+<text x="92" y="259" font-size="14" font-weight="700" fill="#1d2939" text-anchor="middle">2</text>
+<text x="92" y="292" font-size="13" fill="#667085" text-anchor="middle">★</text>
+<rect x="152" y="100" width="64" height="170" rx="6" fill="#f04438"/>
+<text x="184" y="92" font-size="14" font-weight="700" fill="#1d2939" text-anchor="middle">135</text>
+<text x="184" y="292" font-size="13" fill="#667085" text-anchor="middle">★★</text>
+<rect x="244" y="232" width="64" height="38" rx="6" fill="#fdb022"/>
+<text x="276" y="224" font-size="14" font-weight="700" fill="#1d2939" text-anchor="middle">30</text>
+<text x="276" y="292" font-size="13" fill="#667085" text-anchor="middle">★★★</text>
+<rect x="336" y="162" width="64" height="108" rx="6" fill="#12b76a"/>
+<text x="368" y="154" font-size="14" font-weight="700" fill="#1d2939" text-anchor="middle">86</text>
+<text x="368" y="292" font-size="13" fill="#667085" text-anchor="middle">★★★★</text>
+<rect x="428" y="211" width="64" height="59" rx="6" fill="#12b76a"/>
+<text x="460" y="203" font-size="14" font-weight="700" fill="#1d2939" text-anchor="middle">47</text>
+<text x="460" y="292" font-size="13" fill="#667085" text-anchor="middle">★★★★★</text>
+<text x="560" y="110" font-size="14" font-weight="700" fill="#1d2939">Les 30 avis notés 3 ★ (neutre)</text>
+<rect x="560" y="126" width="242" height="26" rx="5" fill="#f04438"/>
+<rect x="802" y="126" width="48" height="26" rx="5" fill="#12b76a"/>
+<text x="570" y="144" font-size="13" font-weight="700" fill="#fff">25 négatifs</text>
+<text x="842" y="144" font-size="13" font-weight="700" fill="#fff" text-anchor="end">5</text>
+<text x="560" y="182" font-size="13" fill="#667085">Les avis négatifs mais nuancés sont ceux</text>
+<text x="560" y="202" font-size="13" fill="#667085">que le modèle hésite à trancher.</text>
+<text x="560" y="232" font-size="13" fill="#667085">La note 1 ★ n&#x27;est presque jamais utilisée :</text>
+<text x="560" y="252" font-size="13" fill="#667085">la force des opinions négatives est écrasée.</text>
+</svg>

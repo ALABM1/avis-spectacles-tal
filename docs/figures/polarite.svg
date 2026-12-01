@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="899" height="329" rx="14" fill="#ffffff" stroke="#e4e7ec"/>
+<text x="28" y="40" font-size="19" font-weight="700" fill="#1d2939">Polarité : un petit modèle local ne bat pas Naive Bayes</text>
+<text x="28" y="63" font-size="13" fill="#667085">Axe tronqué à 0,80. Le modèle tranche mieux quand il tranche, mais classe 10 % des avis en neutre.</text>
+<line x1="330" y1="92" x2="330" y2="290" stroke="#f2f4f7" stroke-width="2"/>
+<text x="330" y="310" font-size="12" fill="#667085" text-anchor="middle">0,80</text>
+<line x1="457" y1="92" x2="457" y2="290" stroke="#f2f4f7" stroke-width="2"/>
+<text x="457" y="310" font-size="12" fill="#667085" text-anchor="middle">0,85</text>
+<line x1="585" y1="92" x2="585" y2="290" stroke="#f2f4f7" stroke-width="2"/>
+<text x="585" y="310" font-size="12" fill="#667085" text-anchor="middle">0,90</text>
+<line x1="712" y1="92" x2="712" y2="290" stroke="#f2f4f7" stroke-width="2"/>
+<text x="712" y="310" font-size="12" fill="#667085" text-anchor="middle">0,95</text>
+<line x1="840" y1="92" x2="840" y2="290" stroke="#f2f4f7" stroke-width="2"/>
+<text x="840" y="310" font-size="12" fill="#667085" text-anchor="middle">1,00</text>
+<text x="28" y="104" font-size="12" font-weight="700" fill="#667085" letter-spacing="0.6">F1 MACRO</text>
+<text x="318" y="128" font-size="13" fill="#1d2939" text-anchor="end">Naive Bayes, 2 000 avis</text>
+<rect x="330" y="116" width="214" height="18" rx="4" fill="#7a8699"/>
+<text x="552" y="130" font-size="13" font-weight="700" fill="#1d2939">0,884</text>
+<text x="318" y="154" font-size="13" fill="#1d2939" text-anchor="end">Naive Bayes, mêmes 300 avis</text>
+<rect x="330" y="142" width="260" height="18" rx="4" fill="#7a8699"/>
+<text x="598" y="156" font-size="13" font-weight="700" fill="#1d2939">0,902</text>
+<text x="318" y="180" font-size="13" fill="#1d2939" text-anchor="end">llama3.2:3b local, zéro exemple, 300 avis</text>
+<rect x="330" y="168" width="247" height="18" rx="4" fill="#6941c6"/>
+<text x="585" y="182" font-size="13" font-weight="700" fill="#1d2939">0,897</text>
+<text x="28" y="208" font-size="12" font-weight="700" fill="#667085" letter-spacing="0.6">EXACTITUDE HORS NEUTRE</text>
+<text x="318" y="232" font-size="13" fill="#1d2939" text-anchor="end">Naive Bayes, 2 000 avis</text>
+<rect x="330" y="220" width="214" height="18" rx="4" fill="#7a8699"/>
+<text x="552" y="234" font-size="13" font-weight="700" fill="#1d2939">0,884</text>
+<text x="318" y="258" font-size="13" fill="#1d2939" text-anchor="end">Naive Bayes, mêmes 300 avis</text>
+<rect x="330" y="246" width="263" height="18" rx="4" fill="#7a8699"/>
+<text x="601" y="260" font-size="13" font-weight="700" fill="#1d2939">0,903</text>
+<text x="318" y="284" font-size="13" fill="#1d2939" text-anchor="end">llama3.2:3b local, zéro exemple, 300 avis</text>
+<rect x="330" y="272" width="367" height="18" rx="4" fill="#6941c6"/>
+<text x="705" y="286" font-size="13" font-weight="700" fill="#1d2939">0,944</text>
+</svg>

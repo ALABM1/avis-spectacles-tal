@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="899" height="399" rx="14" fill="#ffffff" stroke="#e4e7ec"/>
+<text x="28" y="40" font-size="19" font-weight="700" fill="#1d2939">Les mots qui distinguent avis positifs et négatifs</text>
+<text x="28" y="63" font-size="13" fill="#667085">Log-odds ratio avec a priori de Dirichlet (Monroe et al., 2008), score z, 2 000 avis.</text>
+<line x1="450" y1="88" x2="450" y2="372" stroke="#e4e7ec" stroke-width="2"/>
+<text x="436" y="96" font-size="12" font-weight="700" fill="#f04438" text-anchor="end" letter-spacing="0.6">AVIS NÉGATIFS</text>
+<text x="464" y="96" font-size="12" font-weight="700" fill="#12b76a" letter-spacing="0.6">AVIS POSITIFS</text>
+<rect x="118" y="112" width="328" height="18" rx="4" fill="#f04438" fill-opacity="0.85"/>
+<text x="110" y="126" font-size="13" fill="#1d2939" text-anchor="end">rien <tspan fill="#667085">-9,1</tspan></text>
+<rect x="454" y="112" width="274" height="18" rx="4" fill="#12b76a" fill-opacity="0.85"/>
+<text x="736" y="126" font-size="13" fill="#1d2939">excellent <tspan fill="#667085">7,6</tspan></text>
+<rect x="144" y="138" width="302" height="18" rx="4" fill="#f04438" fill-opacity="0.85"/>
+<text x="136" y="152" font-size="13" fill="#1d2939" text-anchor="end">mauvais <tspan fill="#667085">-8,4</tspan></text>
+<rect x="454" y="138" width="223" height="18" rx="4" fill="#12b76a" fill-opacity="0.85"/>
+<text x="685" y="152" font-size="13" fill="#1d2939">magnifique <tspan fill="#667085">6,2</tspan></text>
+<rect x="172" y="164" width="274" height="18" rx="4" fill="#f04438" fill-opacity="0.85"/>
+<text x="164" y="178" font-size="13" fill="#1d2939" text-anchor="end">mal <tspan fill="#667085">-7,6</tspan></text>
+<rect x="454" y="164" width="187" height="18" rx="4" fill="#12b76a" fill-opacity="0.85"/>
+<text x="649" y="178" font-size="13" fill="#1d2939">oeuvre <tspan fill="#667085">5,2</tspan></text>
+<rect x="205" y="190" width="241" height="18" rx="4" fill="#f04438" fill-opacity="0.85"/>
+<text x="197" y="204" font-size="13" fill="#1d2939" text-anchor="end">trop <tspan fill="#667085">-6,7</tspan></text>
+<rect x="454" y="190" width="187" height="18" rx="4" fill="#12b76a" fill-opacity="0.85"/>
+<text x="649" y="204" font-size="13" fill="#1d2939">chef <tspan fill="#667085">5,2</tspan></text>
+<rect x="208" y="216" width="238" height="18" rx="4" fill="#f04438" fill-opacity="0.85"/>
+<text x="200" y="230" font-size="13" fill="#1d2939" text-anchor="end">intérêt <tspan fill="#667085">-6,6</tspan></text>
+<rect x="454" y="216" width="176" height="18" rx="4" fill="#12b76a" fill-opacity="0.85"/>
+<text x="638" y="230" font-size="13" fill="#1d2939">chef oeuvre <tspan fill="#667085">4,9</tspan></text>
+<rect x="230" y="242" width="216" height="18" rx="4" fill="#f04438" fill-opacity="0.85"/>
+<text x="222" y="256" font-size="13" fill="#1d2939" text-anchor="end">pire <tspan fill="#667085">-6,0</tspan></text>
+<rect x="454" y="242" width="173" height="18" rx="4" fill="#12b76a" fill-opacity="0.85"/>
+<text x="635" y="256" font-size="13" fill="#1d2939">vie <tspan fill="#667085">4,8</tspan></text>
+<rect x="237" y="268" width="209" height="18" rx="4" fill="#f04438" fill-opacity="0.85"/>
+<text x="229" y="282" font-size="13" fill="#1d2939" text-anchor="end">ridicule <tspan fill="#667085">-5,8</tspan></text>
+<rect x="454" y="268" width="173" height="18" rx="4" fill="#12b76a" fill-opacity="0.85"/>
+<text x="635" y="282" font-size="13" fill="#1d2939">homme <tspan fill="#667085">4,8</tspan></text>
+<rect x="241" y="294" width="205" height="18" rx="4" fill="#f04438" fill-opacity="0.85"/>
+<text x="233" y="308" font-size="13" fill="#1d2939" text-anchor="end">chose <tspan fill="#667085">-5,7</tspan></text>
+<rect x="454" y="294" width="162" height="18" rx="4" fill="#12b76a" fill-opacity="0.85"/>
+<text x="624" y="308" font-size="13" fill="#1d2939">parfait <tspan fill="#667085">4,5</tspan></text>
+<rect x="244" y="320" width="202" height="18" rx="4" fill="#f04438" fill-opacity="0.85"/>
+<text x="236" y="334" font-size="13" fill="#1d2939" text-anchor="end">dommage <tspan fill="#667085">-5,6</tspan></text>
+<rect x="454" y="320" width="162" height="18" rx="4" fill="#12b76a" fill-opacity="0.85"/>
+<text x="624" y="334" font-size="13" fill="#1d2939">parfaitement <tspan fill="#667085">4,5</tspan></text>
+<rect x="248" y="346" width="198" height="18" rx="4" fill="#f04438" fill-opacity="0.85"/>
+<text x="240" y="360" font-size="13" fill="#1d2939" text-anchor="end">manque <tspan fill="#667085">-5,5</tspan></text>
+<rect x="454" y="346" width="158" height="18" rx="4" fill="#12b76a" fill-opacity="0.85"/>
+<text x="620" y="360" font-size="13" fill="#1d2939">disney <tspan fill="#667085">4,4</tspan></text>
+</svg>

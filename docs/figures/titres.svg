@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="336" viewBox="0 0 900 336" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="899" height="335" rx="14" fill="#ffffff" stroke="#e4e7ec"/>
+<text x="28" y="40" font-size="19" font-weight="700" fill="#1d2939">Titres ambigus : de 351 mentions à 27</text>
+<text x="28" y="63" font-size="13" fill="#667085">Domino, César, Le Scénario : ces titres sont aussi des films, des personnages ou des mots courants.</text>
+<rect x="28" y="92" width="400" height="44" rx="8" fill="#98a2b3"/>
+<text x="44" y="121" font-size="20" font-weight="800" fill="#fff">351</text>
+<text x="446" y="111" font-size="14" font-weight="700" fill="#1d2939">Correspondance de texte simple</text>
+<text x="446" y="129" font-size="12.5" fill="#667085">chaque titre trouvé tel quel dans 2 000 avis</text>
+<rect x="28" y="154" width="112" height="44" rx="8" fill="#9e77ed"/>
+<text x="44" y="183" font-size="20" font-weight="800" fill="#fff">98</text>
+<text x="158" y="173" font-size="14" font-weight="700" fill="#1d2939">Règle v1 : contexte large</text>
+<text x="158" y="191" font-size="12.5" fill="#667085">accepte jeu, acteurs, scène… (aussi des mots de films)</text>
+<rect x="28" y="216" width="60" height="44" rx="8" fill="#6941c6"/>
+<text x="44" y="245" font-size="20" font-weight="800" fill="#fff">27</text>
+<text x="106" y="235" font-size="14" font-weight="700" fill="#1d2939">Règle v2 : contexte théâtral</text>
+<text x="106" y="253" font-size="12.5" fill="#667085">guillemets, majuscules, pièce, comédien, représentation</text>
+<text x="28" y="292" font-size="12.5" fill="#667085">Contrôle sans vérité terrain : Wikipédia qualifie 110 titres d'homonymes, l'heuristique en juge 114 ambigus, 71 en commun.</text>
+<text x="28" y="312" font-size="12.5" fill="#667085">Limite : les 27 restants désignent surtout des homonymes (film, personnage). L'étape suivante est le liage d'entités.</text>
+</svg>
