@@ -1,0 +1,78 @@
+collecte {'titres': 351, 'avis_train': 4000, 'avis_test': 2000, 'pages_non_suivies_robots': 1} 1s
+naive bayes {'n': 2000, 'exactitude': 0.884, 'f1_macro': 0.884, 'taux_neutre': 0.0, 'exactitude_hors_neutre': 0.884, 'matrice': {'négatif': {'négatif': 938, 'neutre': 0, 'positif': 118}, 'positif': {'négatif': 114, 'neutre': 0, 'positif': 830}}}
+  llm 50/300 132s
+  llm 100/300 261s
+  llm 150/300 409s
+  llm 200/300 570s
+  llm 250/300 734s
+  llm 300/300 896s
+llm {'n': 300, 'exactitude': 0.85, 'f1_macro': 0.897, 'taux_neutre': 0.1, 'exactitude_hors_neutre': 0.944, 'matrice': {'négatif': {'négatif': 133, 'neutre': 25, 'positif': 11}, 'positif': {'négatif': 4, 'neutre': 5, 'positif': 122}}, 'reponses_illisibles': 0, 'distribution_etoiles': {1: 2, 2: 135, 3: 30, 4: 86, 5: 47}, 'secondes_par_avis': 2.99}
+{
+ "titres": {
+  "titres_analyses": 349,
+  "qualifies_par_wikipedia": 110,
+  "ambigus_selon_heuristique": 114,
+  "accord_les_deux": 71,
+  "exemples_ambigus": [
+   "Proverbe",
+   "10 ans de mariage",
+   "À la belle étoile",
+   "À la française",
+   "À la porte",
+   "À moitié chemin",
+   "Abd'Allah",
+   "Achille",
+   "Adagio",
+   "Adonis",
+   "Agamemnon",
+   "Agathocle",
+   "Agésilas",
+   "L'Aide-mémoire",
+   "L'Aiglon",
+   "L'Alouette",
+   "Amaryllis",
+   "L'Amour de l'art",
+   "L'amour vient en jouant",
+   "L'Amuse-gueule"
+  ]
+ },
+ "intensite": {
+  "source_du_score": "modèle de langue",
+  "avis_parcourus": 300,
+  "mentions": 5,
+  "par_oeuvre": {
+   "Brutus": {
+    "volume": 1,
+    "force_moyenne": 1.0,
+    "polarite_moyenne": 1.0,
+    "intensite": 0.693
+   },
+   "César": {
+    "volume": 1,
+    "force_moyenne": 1.0,
+    "polarite_moyenne": 1.0,
+    "intensite": 0.693
+   },
+   "Arsène Lupin": {
+    "volume": 1,
+    "force_moyenne": 0.5,
+    "polarite_moyenne": -0.5,
+    "intensite": 0.347
+   },
+   "Domino": {
+    "volume": 1,
+    "force_moyenne": 0.5,
+    "polarite_moyenne": -0.5,
+    "intensite": 0.347
+   },
+   "La Culotte": {
+    "volume": 1,
+    "force_moyenne": 0.0,
+    "polarite_moyenne": 0.0,
+    "intensite": 0.0
+   }
+  }
+ },
+ "duree_s": 901
+}
+FIN

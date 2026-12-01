@@ -1,0 +1,382 @@
+{
+ "parametres": {
+  "n_train": 4000,
+  "n_test": 2000,
+  "n_llm": 0,
+  "modele": "qwen3-4b-8k",
+  "graine": 2026
+ },
+ "collecte": {
+  "titres": 351,
+  "avis_train": 4000,
+  "avis_test": 2000,
+  "pages_non_suivies_robots": 1
+ },
+ "naive_bayes": {
+  "n": 2000,
+  "exactitude": 0.884,
+  "f1_macro": 0.884,
+  "taux_neutre": 0.0,
+  "exactitude_hors_neutre": 0.884,
+  "matrice": {
+   "négatif": {
+    "négatif": 938,
+    "neutre": 0,
+    "positif": 118
+   },
+   "positif": {
+    "négatif": 114,
+    "neutre": 0,
+    "positif": 830
+   }
+  }
+ },
+ "themes": {
+  "positif": [
+   [
+    "excellent",
+    7.6
+   ],
+   [
+    "magnifique",
+    6.2
+   ],
+   [
+    "oeuvre",
+    5.2
+   ],
+   [
+    "chef",
+    5.2
+   ],
+   [
+    "chef oeuvre",
+    4.9
+   ],
+   [
+    "vie",
+    4.8
+   ],
+   [
+    "homme",
+    4.8
+   ],
+   [
+    "parfait",
+    4.5
+   ],
+   [
+    "parfaitement",
+    4.5
+   ],
+   [
+    "disney",
+    4.4
+   ],
+   [
+    "vraie",
+    4.3
+   ],
+   [
+    "superbe",
+    4.1
+   ],
+   [
+    "parfois",
+    4.1
+   ],
+   [
+    "émouvant",
+    4.1
+   ],
+   [
+    "merveille",
+    3.9
+   ]
+  ],
+  "négatif": [
+   [
+    "rien",
+    -9.1
+   ],
+   [
+    "mauvais",
+    -8.4
+   ],
+   [
+    "mal",
+    -7.6
+   ],
+   [
+    "trop",
+    -6.7
+   ],
+   [
+    "intérêt",
+    -6.6
+   ],
+   [
+    "pire",
+    -6.0
+   ],
+   [
+    "ridicule",
+    -5.8
+   ],
+   [
+    "chose",
+    -5.7
+   ],
+   [
+    "dommage",
+    -5.6
+   ],
+   [
+    "manque",
+    -5.5
+   ],
+   [
+    "ennuyeux",
+    -5.5
+   ],
+   [
+    "scénario",
+    -5.5
+   ],
+   [
+    "pu",
+    -5.4
+   ],
+   [
+    "série",
+    -5.3
+   ],
+   [
+    "nul",
+    -5.3
+   ]
+  ]
+ },
+ "titres": {
+  "titres_analyses": 349,
+  "qualifies_par_wikipedia": 110,
+  "ambigus_selon_heuristique": 29,
+  "accord_les_deux": 10,
+  "exemples_ambigus": [
+   "10 ans de mariage",
+   "À la belle étoile",
+   "À la française",
+   "À la porte",
+   "À moitié chemin",
+   "L'Amour de l'art",
+   "L'amour vient en jouant",
+   "L'Anglais tel qu'on le parle",
+   "Le Beau Jeune Homme",
+   "La Belle Vie",
+   "La Bête",
+   "La Bonne Moitié",
+   "Les Bonnes",
+   "C'est la faute du mari",
+   "Celles qu'on prend dans ses bras",
+   "C'était quand la dernière fois ?",
+   "Cette femme est à moi",
+   "Épisode de la vie d'un auteur",
+   "Le Scénario",
+   "Tu étais si gentil quand tu étais petit"
+  ]
+ },
+ "intensite": {
+  "source_du_score": "Naive Bayes",
+  "avis_parcourus": 2000,
+  "mentions": 98,
+  "par_oeuvre": {
+   "Le Scénario": {
+    "volume": 33,
+    "force_moyenne": 0.932,
+    "polarite_moyenne": -0.318,
+    "intensite": 3.286
+   },
+   "Père": {
+    "volume": 11,
+    "force_moyenne": 0.917,
+    "polarite_moyenne": -0.351,
+    "intensite": 2.28
+   },
+   "Psyché": {
+    "volume": 7,
+    "force_moyenne": 0.985,
+    "polarite_moyenne": 0.985,
+    "intensite": 2.048
+   },
+   "César": {
+    "volume": 6,
+    "force_moyenne": 0.988,
+    "polarite_moyenne": 0.988,
+    "intensite": 1.922
+   },
+   "Domino": {
+    "volume": 4,
+    "force_moyenne": 0.997,
+    "polarite_moyenne": -0.997,
+    "intensite": 1.605
+   },
+   "Potiche": {
+    "volume": 4,
+    "force_moyenne": 0.979,
+    "polarite_moyenne": -0.521,
+    "intensite": 1.576
+   },
+   "Arsène Lupin": {
+    "volume": 3,
+    "force_moyenne": 1.0,
+    "polarite_moyenne": -1.0,
+    "intensite": 1.386
+   },
+   "Patate": {
+    "volume": 3,
+    "force_moyenne": 0.982,
+    "polarite_moyenne": -0.982,
+    "intensite": 1.361
+   },
+   "Batailles": {
+    "volume": 2,
+    "force_moyenne": 1.0,
+    "polarite_moyenne": 1.0,
+    "intensite": 1.099
+   },
+   "La Veuve": {
+    "volume": 2,
+    "force_moyenne": 1.0,
+    "polarite_moyenne": 1.0,
+    "intensite": 1.099
+   },
+   "Cendrillon": {
+    "volume": 2,
+    "force_moyenne": 1.0,
+    "polarite_moyenne": 1.0,
+    "intensite": 1.099
+   },
+   "Ariane": {
+    "volume": 2,
+    "force_moyenne": 0.808,
+    "polarite_moyenne": 0.808,
+    "intensite": 0.888
+   },
+   "Brutus": {
+    "volume": 1,
+    "force_moyenne": 1.0,
+    "polarite_moyenne": 1.0,
+    "intensite": 0.693
+   },
+   "Œdipe": {
+    "volume": 1,
+    "force_moyenne": 1.0,
+    "polarite_moyenne": 1.0,
+    "intensite": 0.693
+   },
+   "À la française": {
+    "volume": 1,
+    "force_moyenne": 1.0,
+    "polarite_moyenne": -1.0,
+    "intensite": 0.693
+   },
+   "Annibal": {
+    "volume": 1,
+    "force_moyenne": 1.0,
+    "polarite_moyenne": -1.0,
+    "intensite": 0.693
+   },
+   "Anastasia": {
+    "volume": 1,
+    "force_moyenne": 1.0,
+    "polarite_moyenne": -1.0,
+    "intensite": 0.693
+   },
+   "L'Atelier": {
+    "volume": 1,
+    "force_moyenne": 1.0,
+    "polarite_moyenne": -1.0,
+    "intensite": 0.693
+   },
+   "Amitiés sincères": {
+    "volume": 1,
+    "force_moyenne": 0.999,
+    "polarite_moyenne": -0.999,
+    "intensite": 0.693
+   },
+   "Achille": {
+    "volume": 1,
+    "force_moyenne": 1.0,
+    "polarite_moyenne": -1.0,
+    "intensite": 0.693
+   },
+   "Le Nombril": {
+    "volume": 1,
+    "force_moyenne": 1.0,
+    "polarite_moyenne": -1.0,
+    "intensite": 0.693
+   },
+   "L'Orchestre": {
+    "volume": 1,
+    "force_moyenne": 1.0,
+    "polarite_moyenne": 1.0,
+    "intensite": 0.693
+   },
+   "Avant de s'envoler": {
+    "volume": 1,
+    "force_moyenne": 1.0,
+    "polarite_moyenne": 1.0,
+    "intensite": 0.693
+   },
+   "Architecture": {
+    "volume": 1,
+    "force_moyenne": 1.0,
+    "polarite_moyenne": 1.0,
+    "intensite": 0.693
+   },
+   "Théodore": {
+    "volume": 1,
+    "force_moyenne": 1.0,
+    "polarite_moyenne": 1.0,
+    "intensite": 0.693
+   },
+   "Arrête de pleurer Pénélope": {
+    "volume": 1,
+    "force_moyenne": 1.0,
+    "polarite_moyenne": -1.0,
+    "intensite": 0.693
+   },
+   "La Suivante": {
+    "volume": 1,
+    "force_moyenne": 1.0,
+    "polarite_moyenne": 1.0,
+    "intensite": 0.693
+   },
+   "La Culotte": {
+    "volume": 1,
+    "force_moyenne": 0.997,
+    "polarite_moyenne": -0.997,
+    "intensite": 0.691
+   },
+   "Adonis": {
+    "volume": 1,
+    "force_moyenne": 0.987,
+    "polarite_moyenne": 0.987,
+    "intensite": 0.684
+   },
+   "Antigone": {
+    "volume": 1,
+    "force_moyenne": 0.965,
+    "polarite_moyenne": -0.965,
+    "intensite": 0.669
+   },
+   "L'Augmentation": {
+    "volume": 1,
+    "force_moyenne": 0.682,
+    "polarite_moyenne": -0.682,
+    "intensite": 0.472
+   }
+  }
+ },
+ "duree_s": 91
+}

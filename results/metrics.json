@@ -1,0 +1,273 @@
+{
+ "parametres": {
+  "n_train": 4000,
+  "n_test": 2000,
+  "n_llm": 300,
+  "modele": "llama3.2:3b",
+  "graine": 2026
+ },
+ "collecte": {
+  "titres": 351,
+  "avis_train": 4000,
+  "avis_test": 2000,
+  "pages_non_suivies_robots": 1
+ },
+ "naive_bayes": {
+  "n": 2000,
+  "exactitude": 0.884,
+  "f1_macro": 0.884,
+  "taux_neutre": 0.0,
+  "exactitude_hors_neutre": 0.884,
+  "matrice": {
+   "négatif": {
+    "négatif": 938,
+    "neutre": 0,
+    "positif": 118
+   },
+   "positif": {
+    "négatif": 114,
+    "neutre": 0,
+    "positif": 830
+   }
+  }
+ },
+ "llm": {
+  "n": 300,
+  "exactitude": 0.85,
+  "f1_macro": 0.897,
+  "taux_neutre": 0.1,
+  "exactitude_hors_neutre": 0.944,
+  "matrice": {
+   "négatif": {
+    "négatif": 133,
+    "neutre": 25,
+    "positif": 11
+   },
+   "positif": {
+    "négatif": 4,
+    "neutre": 5,
+    "positif": 122
+   }
+  },
+  "reponses_illisibles": 0,
+  "distribution_etoiles": {
+   "1": 2,
+   "2": 135,
+   "3": 30,
+   "4": 86,
+   "5": 47
+  },
+  "secondes_par_avis": 2.99
+ },
+ "naive_bayes_meme_echantillon": {
+  "n": 300,
+  "exactitude": 0.903,
+  "f1_macro": 0.902,
+  "taux_neutre": 0.0,
+  "exactitude_hors_neutre": 0.903,
+  "matrice": {
+   "négatif": {
+    "négatif": 151,
+    "neutre": 0,
+    "positif": 18
+   },
+   "positif": {
+    "négatif": 11,
+    "neutre": 0,
+    "positif": 120
+   }
+  }
+ },
+ "themes": {
+  "positif": [
+   [
+    "excellent",
+    7.6
+   ],
+   [
+    "magnifique",
+    6.2
+   ],
+   [
+    "oeuvre",
+    5.2
+   ],
+   [
+    "chef",
+    5.2
+   ],
+   [
+    "chef oeuvre",
+    4.9
+   ],
+   [
+    "vie",
+    4.8
+   ],
+   [
+    "homme",
+    4.8
+   ],
+   [
+    "parfait",
+    4.5
+   ],
+   [
+    "parfaitement",
+    4.5
+   ],
+   [
+    "disney",
+    4.4
+   ],
+   [
+    "vraie",
+    4.3
+   ],
+   [
+    "superbe",
+    4.1
+   ],
+   [
+    "parfois",
+    4.1
+   ],
+   [
+    "émouvant",
+    4.1
+   ],
+   [
+    "merveille",
+    3.9
+   ]
+  ],
+  "négatif": [
+   [
+    "rien",
+    -9.1
+   ],
+   [
+    "mauvais",
+    -8.4
+   ],
+   [
+    "mal",
+    -7.6
+   ],
+   [
+    "trop",
+    -6.7
+   ],
+   [
+    "intérêt",
+    -6.6
+   ],
+   [
+    "pire",
+    -6.0
+   ],
+   [
+    "ridicule",
+    -5.8
+   ],
+   [
+    "chose",
+    -5.7
+   ],
+   [
+    "dommage",
+    -5.6
+   ],
+   [
+    "manque",
+    -5.5
+   ],
+   [
+    "ennuyeux",
+    -5.5
+   ],
+   [
+    "scénario",
+    -5.5
+   ],
+   [
+    "pu",
+    -5.4
+   ],
+   [
+    "série",
+    -5.3
+   ],
+   [
+    "nul",
+    -5.3
+   ]
+  ]
+ },
+ "titres": {
+  "titres_analyses": 349,
+  "qualifies_par_wikipedia": 110,
+  "ambigus_selon_heuristique": 114,
+  "accord_les_deux": 71,
+  "exemples_ambigus": [
+   "Proverbe",
+   "10 ans de mariage",
+   "À la belle étoile",
+   "À la française",
+   "À la porte",
+   "À moitié chemin",
+   "Abd'Allah",
+   "Achille",
+   "Adagio",
+   "Adonis",
+   "Agamemnon",
+   "Agathocle",
+   "Agésilas",
+   "L'Aide-mémoire",
+   "L'Aiglon",
+   "L'Alouette",
+   "Amaryllis",
+   "L'Amour de l'art",
+   "L'amour vient en jouant",
+   "L'Amuse-gueule"
+  ]
+ },
+ "intensite": {
+  "source_du_score": "modèle de langue",
+  "avis_parcourus": 300,
+  "mentions": 5,
+  "par_oeuvre": {
+   "Brutus": {
+    "volume": 1,
+    "force_moyenne": 1.0,
+    "polarite_moyenne": 1.0,
+    "intensite": 0.693
+   },
+   "César": {
+    "volume": 1,
+    "force_moyenne": 1.0,
+    "polarite_moyenne": 1.0,
+    "intensite": 0.693
+   },
+   "Arsène Lupin": {
+    "volume": 1,
+    "force_moyenne": 0.5,
+    "polarite_moyenne": -0.5,
+    "intensite": 0.347
+   },
+   "Domino": {
+    "volume": 1,
+    "force_moyenne": 0.5,
+    "polarite_moyenne": -0.5,
+    "intensite": 0.347
+   },
+   "La Culotte": {
+    "volume": 1,
+    "force_moyenne": 0.0,
+    "polarite_moyenne": 0.0,
+    "intensite": 0.0
+   }
+  }
+ },
+ "duree_s": 901
+}
